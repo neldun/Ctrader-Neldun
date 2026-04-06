@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31729.503
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Candle Scalper cBot", "Candle Scalper cBot\Candle Scalper cBot.csproj", "{5B509B07-CCBC-4AF1-BDAF-978AB21781EC}"
+EndProject
+Global
+        GlobalSection(SolutionConfigurationPlatforms) = preSolution
+                Debug|Any CPU = Debug|Any CPU
+                Release|Any CPU = Release|Any CPU
+        EndGlobalSection
+        GlobalSection(ProjectConfigurationPlatforms) = postSolution
+                {5B509B07-CCBC-4AF1-BDAF-978AB21781EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+                {5B509B07-CCBC-4AF1-BDAF-978AB21781EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+                {5B509B07-CCBC-4AF1-BDAF-978AB21781EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+                {5B509B07-CCBC-4AF1-BDAF-978AB21781EC}.Release|Any CPU.Build.0 = Release|Any CPU
+        EndGlobalSection
+        GlobalSection(SolutionProperties) = preSolution
+                HideSolutionNode = FALSE
+        EndGlobalSection
+        GlobalSection(ExtensibilityGlobals) = postSolution
+                SolutionGuid = {A3780BC0-A139-4B14-8F83-8E509365EC72}
+        EndGlobalSection
+EndGlobal
